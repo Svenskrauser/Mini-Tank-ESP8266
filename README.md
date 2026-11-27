@@ -1,7 +1,7 @@
 # Mini-Tank ESP8266
 
 <p align="center">
-  <img src="assets/mini-tank-cover.webp" width="100%" alt="Mini-Tank ESP8266 FU-C, a Wi-Fi controller for a tracked toy vehicle. KiCad render of the 35 × 57.5 mm PCB.">
+  <img src="assets/mini-tank-cover.webp" width="100%" alt="Mini-Tank ESP8266 FU-C, an educational robotics PCB for learning SMD and through-hole soldering. KiCad render of the 35 × 57.5 mm board.">
 </p>
 
 <p align="center">
