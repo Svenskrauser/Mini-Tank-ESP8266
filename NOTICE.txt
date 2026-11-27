@@ -1,0 +1,12 @@
+Mini-Tank ESP8266, FU-C
+
+The project design is licensed under the GNU Affero General Public License
+version 3. See LICENSE for the full text.
+
+Three standard component STEP models in hardware/models are from the KiCad
+libraries and retain their CC BY-SA 4.0 notices and the KiCad library exception.
+https://www.kicad.org/libraries/license/
+
+Vendor models referenced by the PCB retain their original terms. Six
+EasyEDA-sourced VRML models used when rendering the populated board are
+external dependencies and are not redistributed here.

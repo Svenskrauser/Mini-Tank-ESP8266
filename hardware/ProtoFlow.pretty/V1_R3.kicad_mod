@@ -1,0 +1,285 @@
+(footprint "V1_R3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R3"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "bf1f100b-e01a-42bd-89df-7921894f026e")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "1k"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c58ff0d6-a8f2-4a0b-b6c9-97b879e8ad79")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2647df91-4171-42a1-98da-465ac5dbf78c")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(property "Description" "Resistor, US symbol"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "05d4d562-2f26-4259-b0b4-0183e0d27037")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(property "Manufacturer" "UNI-ROYAL"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6370eff5-1c7c-585f-ad53-c30dbd6bfdd8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "0805W8F1001T5E"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66385b11-14b4-5b44-9f67-c6dbc2d0fbd0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C17513"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f9007f98-cd8b-5b00-a6b7-ede5de5b9873")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Protoflow_Source" "kicad"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0083df92-85a6-5881-9edd-ad204c292b21")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.658 -0.785)
+		(end -1.658 0.785)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "4fc3d651-ef50-4e9e-b693-eb692654f82e")
+	)
+	(fp_line
+		(start -1.658 0.785)
+		(end -0.342 0.785)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1ec8ea8f-a95d-477e-8090-037a5aeb165e")
+	)
+	(fp_line
+		(start -0.342 -0.785)
+		(end -1.658 -0.785)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b89583f3-db86-4d99-bd39-5165e667764f")
+	)
+	(fp_line
+		(start -0.342 -0.775)
+		(end -0.342 -0.785)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "28794d80-0ccb-4be6-9ab2-8a67b2a1b95d")
+	)
+	(fp_line
+		(start -0.342 0.775)
+		(end 0.342 0.775)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "e0597876-5a8b-4933-8a50-e23f2791eea3")
+	)
+	(fp_line
+		(start -0.342 0.785)
+		(end -0.342 0.775)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "5f58154c-7b8a-4c55-b17e-6145439eb4a1")
+	)
+	(fp_line
+		(start 0.342 -0.785)
+		(end 0.342 -0.775)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "00009a0c-7e39-46cf-ac57-ba2db0b0d62f")
+	)
+	(fp_line
+		(start 0.342 -0.775)
+		(end -0.342 -0.775)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "471b0d74-4fab-40a7-adfb-71426df508f0")
+	)
+	(fp_line
+		(start 0.342 0.775)
+		(end 0.342 0.785)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b92ce874-611d-4e0f-8318-8ad928326459")
+	)
+	(fp_line
+		(start 0.342 0.785)
+		(end 1.658 0.785)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "90027d2f-355d-4de1-9c01-39d8f70504b7")
+	)
+	(fp_line
+		(start 1.658 -0.785)
+		(end 0.342 -0.785)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "0aa3f03e-8683-43c1-9572-1cb817b74137")
+	)
+	(fp_line
+		(start 1.658 0.785)
+		(end 1.658 -0.785)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d15d9f8a-2712-4d04-bd18-9c63604de8e7")
+	)
+	(fp_line
+		(start -1 -0.625)
+		(end 1 -0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "398d8e37-3379-4c7c-91d6-af9686accfe1")
+	)
+	(fp_line
+		(start -1 0.625)
+		(end -1 -0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "71a13cf0-aaa1-44a3-aafc-e4281b3daaf6")
+	)
+	(fp_line
+		(start 1 -0.625)
+		(end 1 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "85b3ce6e-d36f-48c1-96f0-07a0d6be1832")
+	)
+	(fp_line
+		(start 1 0.625)
+		(end -1 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f3a6f68a-20fd-49ac-b075-c0a72c01cade")
+	)
+	(pad "1" smd rect
+		(at -1 0)
+		(size 1.016 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "392d39ed-8f41-419a-a0c6-f08259414236")
+	)
+	(pad "2" smd rect
+		(at 1 0)
+		(size 1.016 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4788029e-fcea-4088-a4a8-d8b9d6ec773e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/R_0805_2012Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
