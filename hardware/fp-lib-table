@@ -1,1 +1,1 @@
-(fp_lib_table (lib (name "ProtoFlow") (type "KiCad") (uri "${KIPRJMOD}/ProtoFlow.pretty") (options "") (descr "V1 original: pads conferidos por IPC-D-356")))
+(fp_lib_table (lib (name "ProjectFootprints") (type "KiCad") (uri "${KIPRJMOD}/ProjectFootprints.pretty") (options "") (descr "V1 original: pads conferidos por IPC-D-356")))

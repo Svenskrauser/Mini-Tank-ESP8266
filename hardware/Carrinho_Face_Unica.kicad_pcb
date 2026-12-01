@@ -93,7 +93,7 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "ProtoFlow:V1_RJ3"
+	(footprint "ProjectFootprints:V1_RJ3"
 		(layer "F.Cu")
 		(uuid "0091a92d-91f1-40ce-8755-0fd671d15863")
 		(at 121.75 131.64 -45)
@@ -172,18 +172,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2c3b651d-6763-51e2-a5bb-65f417f9a77d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 315)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "71508fab-96c9-5b5d-a50c-6bf5db9e570d")
 			(effects
 				(font
 					(size 1 1)
@@ -388,7 +376,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_C4"
+	(footprint "ProjectFootprints:V1_C4"
 		(layer "F.Cu")
 		(uuid "00d9eecc-c2ab-4ec7-9f66-acc204077038")
 		(at 109.84 125.97 90)
@@ -466,18 +454,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "17a2588e-2af6-513d-8f1e-8af3538c8f4c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5a6145d6-d957-58e3-a31b-000ebd9c1e03")
 			(effects
 				(font
 					(size 1 1)
@@ -705,7 +681,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_H4"
+	(footprint "ProjectFootprints:V1_H4"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "0432d2f3-6e54-41c7-b9c7-dcf27279d3c7")
@@ -780,7 +756,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "ProtoFlow:V1_R6"
+	(footprint "ProjectFootprints:V1_R6"
 		(layer "F.Cu")
 		(uuid "052ee074-73e3-4a3f-93e1-5a406ae7b382")
 		(at 128.25 152.75)
@@ -858,18 +834,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c36c4ec2-9560-53bf-b95a-71dba8b05c15")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c5001344-14c0-53ba-8a9d-35b0595c0d5a")
 			(effects
 				(font
 					(size 1 1)
@@ -1067,7 +1031,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_H2"
+	(footprint "ProjectFootprints:V1_H2"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "076b18a7-ba8c-46df-8d97-a0955789aeb6")
@@ -1142,7 +1106,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "ProtoFlow:V1_MK1"
+	(footprint "ProjectFootprints:V1_MK1"
 		(layer "F.Cu")
 		(uuid "119e4614-8426-4065-9bde-e1c57b4d3362")
 		(at 122.6 116.69 -90)
@@ -1232,18 +1196,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "990d3f7a-2e95-57e1-b056-eced42e7028b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 4.24 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d092fe3c-10da-5d04-8446-612f2b9ccaf1")
 			(effects
 				(font
 					(size 1 1)
@@ -2502,7 +2454,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_H3"
+	(footprint "ProjectFootprints:V1_H3"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "14c1d8cc-655b-45bc-aaee-206203b76194")
@@ -2577,7 +2529,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "ProtoFlow:V1_R1"
+	(footprint "ProjectFootprints:V1_R1"
 		(layer "F.Cu")
 		(uuid "313584d9-58ef-4da3-aca0-814ecea65ad7")
 		(at 111.63 119.25)
@@ -2655,18 +2607,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "25517f99-49c1-5310-9cb1-85ced4c3df51")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f495bd90-aed7-5dcf-810d-fc69c1c69456")
 			(effects
 				(font
 					(size 1 1)
@@ -2864,7 +2804,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_GND_Bridge"
+	(footprint "ProjectFootprints:V1_GND_Bridge"
 		(layer "F.Cu")
 		(uuid "3ce2d71f-3c8a-49a0-b9b8-900e69a784f1")
 		(at 107.4 139.48)
@@ -2943,18 +2883,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "012946aa-3571-58f0-80c3-dddcfb6b6bf2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e730e387-ba77-5f8e-99ef-79f9daa09e79")
 			(effects
 				(font
 					(size 1 1)
@@ -3159,7 +3087,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_R2"
+	(footprint "ProjectFootprints:V1_R2"
 		(layer "F.Cu")
 		(uuid "3d38627d-25f5-4019-97a5-d91455640b7d")
 		(at 113 114.5 90)
@@ -3237,18 +3165,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bfa2bb71-c79a-57fe-90fe-81444f732cad")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "77badd73-54ce-5eae-91e6-771fbd50fbac")
 			(effects
 				(font
 					(size 1 1)
@@ -3446,7 +3362,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_R9"
+	(footprint "ProjectFootprints:V1_R9"
 		(layer "F.Cu")
 		(uuid "4f354046-5132-4ddd-979c-01c3767985ef")
 		(at 108.34 121.2732 -90)
@@ -3536,18 +3452,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "06e4c21e-6f03-5602-86de-855b553456da")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "85bee615-25ae-5da3-bd8d-1b491739ad1a")
 			(effects
 				(font
 					(size 1 1)
@@ -3745,7 +3649,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_R5"
+	(footprint "ProjectFootprints:V1_R5"
 		(layer "F.Cu")
 		(uuid "5d6700db-0317-4cba-8b0b-b97b5cda5806")
 		(at 124.5 131.9125 -90)
@@ -3823,18 +3727,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cd996bc6-a9a4-5174-af82-941df1b1f7a5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "379e1bcd-02a2-5eb3-8522-adcc89234a24")
 			(effects
 				(font
 					(size 1 1)
@@ -4032,7 +3924,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_C1"
+	(footprint "ProjectFootprints:V1_C1"
 		(layer "F.Cu")
 		(uuid "5e507970-80fb-4ece-8773-734c0da37060")
 		(at 113 131.5 90)
@@ -4086,18 +3978,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "784bff34-c856-5022-a02b-b881634a2f26")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "30b4383f-f2ae-54c5-8fe0-1f4f07da2f18")
 			(effects
 				(font
 					(size 1 1)
@@ -4331,7 +4211,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_SW1"
+	(footprint "ProjectFootprints:V1_SW1"
 		(layer "F.Cu")
 		(uuid "64405009-e9e5-4c4f-a954-f9f951cb2b76")
 		(at 107.73 115)
@@ -4409,18 +4289,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "00a1144a-ecee-586b-a5c9-7e35990144b4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bb821c54-ba7e-5367-bd30-9aa6f1207722")
 			(effects
 				(font
 					(size 1 1)
@@ -4716,7 +4584,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_R4"
+	(footprint "ProjectFootprints:V1_R4"
 		(layer "F.Cu")
 		(uuid "67b19dbf-20a2-4c99-804b-99685b473651")
 		(at 132.4 113 90)
@@ -4794,18 +4662,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cabfa980-4640-5aa4-88b1-d35f27bbd5b2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d7704e42-58bf-5068-93da-1cd8d5f5e780")
 			(effects
 				(font
 					(size 1 1)
@@ -5003,7 +4859,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_RJ2"
+	(footprint "ProjectFootprints:V1_RJ2"
 		(layer "F.Cu")
 		(uuid "6b1fe0d8-4400-472e-a776-fed80c063a30")
 		(at 110 130)
@@ -5082,18 +4938,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ccd97595-acfe-5f04-8368-963deb5d22f0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c26401ea-af42-555d-b5af-924ff8172849")
 			(effects
 				(font
 					(size 1 1)
@@ -5296,7 +5140,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_Q1"
+	(footprint "ProjectFootprints:V1_Q1"
 		(layer "F.Cu")
 		(uuid "8bd4b9db-c258-4403-bf72-aae467c8b6b8")
 		(at 105 109.5 90)
@@ -5374,18 +5218,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "44fabdcf-4a91-5429-b572-7801342a98be")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4c3f82a2-eab5-5a04-8064-aecff067bcb8")
 			(effects
 				(font
 					(size 1 1)
@@ -5641,7 +5473,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_RJ1"
+	(footprint "ProjectFootprints:V1_RJ1"
 		(layer "F.Cu")
 		(uuid "8ccf173f-b6b3-4afe-a723-6b8b8e1e3374")
 		(at 116.2 130.8)
@@ -5720,18 +5552,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "84418d09-7b35-5378-9ba4-5d840e936f5f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "478b6c98-e3e0-5a1c-a60a-1a09652eea85")
 			(effects
 				(font
 					(size 1 1)
@@ -5934,7 +5754,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_R7"
+	(footprint "ProjectFootprints:V1_R7"
 		(layer "F.Cu")
 		(uuid "990988d6-ba48-4cf1-90c6-52a5f9531264")
 		(at 111.5 109.75 -90)
@@ -6012,18 +5832,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c214eadb-99a4-5e66-81c0-211bd19a0ecb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e3eefbaa-4059-5581-8d3f-eabf27dd9234")
 			(effects
 				(font
 					(size 1 1)
@@ -6221,7 +6029,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_U1"
+	(footprint "ProjectFootprints:V1_U1"
 		(layer "F.Cu")
 		(uuid "9e3d0366-2e01-4fe8-8990-dd367e1e5fe7")
 		(at 118.81 143.89 90)
@@ -6299,18 +6107,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "89a98f8d-69e9-5333-a257-0247dfb6434b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0f199fc9-66b1-5067-bd33-20b25b9e0313")
 			(effects
 				(font
 					(size 1 1)
@@ -7248,7 +7044,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_C5"
+	(footprint "ProjectFootprints:V1_C5"
 		(layer "F.Cu")
 		(uuid "aa3193a0-ff88-46ad-bd68-5855842abcbc")
 		(at 110.5 152.75 90)
@@ -7374,18 +7170,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6bec7ba8-65ea-50d4-a2bf-3f545e3a8d9c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "native"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b38f541b-5b9c-51ea-9dcf-14cb9629e339")
 			(effects
 				(font
 					(size 1 1)
@@ -7619,7 +7403,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_C7"
+	(footprint "ProjectFootprints:V1_C7"
 		(layer "F.Cu")
 		(uuid "acb4f97f-c82f-48a9-a076-8776c176b382")
 		(at 104.76 125.97 90)
@@ -7709,18 +7493,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "13913cab-0ef2-5b23-953e-5b0b2db71022")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e03ec2d0-eaeb-52df-9e13-86687103fea9")
 			(effects
 				(font
 					(size 1 1)
@@ -7948,7 +7720,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_R3"
+	(footprint "ProjectFootprints:V1_R3"
 		(layer "F.Cu")
 		(uuid "b2904c10-d4e9-4f8b-82b3-c4af50f5ab72")
 		(at 132.4 117 90)
@@ -8026,18 +7798,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f9007f98-cd8b-5b00-a6b7-ede5de5b9873")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0083df92-85a6-5881-9edd-ad204c292b21")
 			(effects
 				(font
 					(size 1 1)
@@ -8235,7 +7995,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_GND_Bridge"
+	(footprint "ProjectFootprints:V1_GND_Bridge"
 		(layer "F.Cu")
 		(uuid "d083f136-7d07-41de-a4e8-786124258848")
 		(at 128.7 131.45 -45)
@@ -8314,18 +8074,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "83c9e40b-bf13-5db3-97e6-7cd76e7cc1bb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2f6c87cd-26e2-53a0-8aa4-a27e079f98b6")
 			(effects
 				(font
 					(size 1 1)
@@ -8530,7 +8278,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_U2"
+	(footprint "ProjectFootprints:V1_U2"
 		(layer "F.Cu")
 		(uuid "e4a55023-ec73-4740-a2bf-ab0aab6bcf88")
 		(at 107.66 135.27)
@@ -8620,18 +8368,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a2a0a8d2-838d-5486-a56b-f461760a2459")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "05438aeb-1e53-59c2-8790-4e2a1ae699dc")
 			(effects
 				(font
 					(size 1 1)
@@ -9047,7 +8783,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_R8"
+	(footprint "ProjectFootprints:V1_R8"
 		(layer "F.Cu")
 		(uuid "f40b7a32-5b2c-4b69-b456-c9914009dd33")
 		(at 108.75 109.75 90)
@@ -9125,18 +8861,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "701c8abe-2110-5437-9297-344dc152ab44")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5dbcd509-3f29-5943-82fd-d92529ef2667")
 			(effects
 				(font
 					(size 1 1)
@@ -9334,7 +9058,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_GND_Bridge"
+	(footprint "ProjectFootprints:V1_GND_Bridge"
 		(layer "F.Cu")
 		(uuid "f43a1a3b-386a-4270-802c-ced67aa39b84")
 		(at 106.3 120.45 -90)
@@ -9413,18 +9137,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "80aa6843-3608-5bed-85a4-88304dc6f3f8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 45)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "410a8838-2e4e-5c65-812b-e09ea2fd4bd9")
 			(effects
 				(font
 					(size 1 1)
@@ -9629,7 +9341,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_H1"
+	(footprint "ProjectFootprints:V1_H1"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "fdcf73d0-d5cb-49bd-aaee-deb2512dd276")
@@ -9704,7 +9416,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "ProtoFlow:V1_CN1"
+	(footprint "ProjectFootprints:V1_CN1"
 		(layer "B.Cu")
 		(uuid "0011012e-ed5c-4279-861b-63223fd7668a")
 		(at 106.75 149.5 180)
@@ -9788,19 +9500,6 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "f8286b58-e55b-556a-9ae3-877528cfcdc7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 180)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "ea780d30-1fe3-570f-b7d7-758b31af28a9")
 			(effects
 				(font
 					(size 1 1)
@@ -9953,7 +9652,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_CN2"
+	(footprint "ProjectFootprints:V1_CN2"
 		(layer "B.Cu")
 		(uuid "23645310-1c51-42aa-95cf-84f0d68ea904")
 		(at 127.5 142.25 90)
@@ -10037,19 +9736,6 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "5a3c6346-12a1-56c5-a793-b54f27294035")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "2fc1c202-64a8-5332-9c5a-7d00e2a73083")
 			(effects
 				(font
 					(size 1 1)
@@ -10172,7 +9858,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_CN3"
+	(footprint "ProjectFootprints:V1_CN3"
 		(layer "B.Cu")
 		(uuid "701ed0e9-00f7-4a72-8500-3ed79b01d374")
 		(at 110.6 142.25 -90)
@@ -10256,19 +9942,6 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a046e577-5809-58ad-a3c7-a8bead125eee")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "85ecdb39-8536-5948-935a-2c6746a6c64f")
 			(effects
 				(font
 					(size 1 1)
@@ -10391,7 +10064,7 @@
 			)
 		)
 	)
-	(footprint "ProtoFlow:V1_CN4"
+	(footprint "ProjectFootprints:V1_CN4"
 		(layer "B.Cu")
 		(uuid "7d55ea59-48fe-411d-b0c6-268b16ebe836")
 		(at 101.75 115.75 90)
@@ -10475,19 +10148,6 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "474d6136-7fe7-5c5d-929c-a67ce628c357")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "58735152-c265-5afc-bb3a-9c1d51f5fc7a")
 			(effects
 				(font
 					(size 1 1)
